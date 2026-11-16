@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <spec-version>3.5</spec-version>
+  <package name="ascii-chat"><title>ascii-chat</title><url>https://ascii-chat.com</url><description>ascii-chat turns your terminal into a tiny enchanted video-chat room: webcams, microphones, multi-person rooms, local and online media, colorful ASCII/glyph/braille rendering, encrypted communication, snapshots, discovery, and modern network transports.</description></package>
+  <package name="ascii-chat-arm64"><title>ascii-chat (ARM64)</title><url>https://ascii-chat.com</url><description>ascii-chat turns your terminal into a tiny enchanted video-chat room: webcams, microphones, multi-person rooms, local and online media, colorful ASCII/glyph/braille rendering, encrypted communication, snapshots, discovery, and modern network transports.</description></package>
+  <package name="libasciichat"><title>libasciichat</title><url>https://ascii-chat.com</url><description>Development headers, libraries, and CMake integration files for libasciichat.</description></package>
+  <package name="libasciichat-arm64"><title>libasciichat (ARM64)</title><url>https://ascii-chat.com</url><description>Development headers, libraries, and CMake integration files for libasciichat.</description></package>
+  <version name="0.16.30" package="ascii-chat" type="zip"><url>https://github.com/zfogg/ascii-chat/releases/download/v0.16.30/ascii-chat-0.16.30-Windows-amd64.zip</url><hash-sum type="SHA-256">B774D063563AC072AA65FFC60336556B282DDCF3A115E96A68FE1C898F438693</hash-sum></version>
+  <version name="0.16.30" package="ascii-chat-arm64" type="zip"><url>https://github.com/zfogg/ascii-chat/releases/download/v0.16.30/ascii-chat-0.16.30-Windows-arm64.zip</url><hash-sum type="SHA-256">7FDF983570A0EE7FD0AC8BE46892A1FDAE9999992094F850CB596CD1A5EE8A88</hash-sum></version>
+  <version name="0.16.30" package="libasciichat" type="zip"><url>https://github.com/zfogg/ascii-chat/releases/download/v0.16.30/libasciichat-0.16.30-Windows-amd64.zip</url><hash-sum type="SHA-256">8894B6EBDFAA0201851AB5432818B97A6D3025F3E510678B496864417E505B17</hash-sum></version>
+  <version name="0.16.30" package="libasciichat-arm64" type="zip"><url>https://github.com/zfogg/ascii-chat/releases/download/v0.16.30/libasciichat-0.16.30-Windows-arm64.zip</url><hash-sum type="SHA-256">9E1839CA708EC1BCB23B74094B65D5593DE15E3BCF952C604A746BB6BEDF3FB0</hash-sum></version>
+</root>
