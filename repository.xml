@@ -1,20 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
   <spec-version>3.5</spec-version>
-  <package name="ascii-chat"><title>ascii-chat - Video chat in your terminal</title><url>https://ascii-chat.com</url><description>ascii-chat turns your terminal into a tiny enchanted video-chat room: webcams, microphones, multi-person rooms, local and online media, colorful ASCII/glyph/braille rendering, encrypted communication, snapshots, discovery, and modern network transports.</description>
+  <package name="ascii-chat"><title>ascii-chat - Video chat in your terminal</title><url>https://ascii-chat.com</url><description>ascii-chat turns your terminal into a tiny enchanted video-chat room: webcams, microphones, multi-person rooms, local and online media, colorful ASCII/glyph/braille rendering, encrypted communication, snapshots, discovery, and modern network transports.</description></package>
+  <package name="ascii-chat-arm64"><title>ascii-chat - Video chat in your terminal (ARM64)</title><url>https://ascii-chat.com</url><description>ascii-chat turns your terminal into a tiny enchanted video-chat room: webcams, microphones, multi-person rooms, local and online media, colorful ASCII/glyph/braille rendering, encrypted communication, snapshots, discovery, and modern network transports.</description></package>
+  <package name="libasciichat"><title>libasciichat</title><url>https://ascii-chat.com</url><description>Development headers, libraries, and CMake integration files for libasciichat.</description></package>
+  <package name="libasciichat-arm64"><title>libasciichat (ARM64)</title><url>https://ascii-chat.com</url><description>Development headers, libraries, and CMake integration files for libasciichat.</description></package>
   <version name="0.16.114" package="ascii-chat" type="zip"><url>https://github.com/zfogg/ascii-chat/releases/download/v0.16.114/ascii-chat-0.16.114-Windows-amd64.zip</url><hash-sum type="SHA-256">20518D5F8BE22DAFDD84DD78D84CF5DB5476C6BE5B9F304752BE30C216BF1284</hash-sum></version>
-</package>
-  <package name="ascii-chat-arm64"><title>ascii-chat - Video chat in your terminal (ARM64)</title><url>https://ascii-chat.com</url><description>ascii-chat turns your terminal into a tiny enchanted video-chat room: webcams, microphones, multi-person rooms, local and online media, colorful ASCII/glyph/braille rendering, encrypted communication, snapshots, discovery, and modern network transports.</description>
   <version name="0.16.114" package="ascii-chat-arm64" type="zip"><url>https://github.com/zfogg/ascii-chat/releases/download/v0.16.114/ascii-chat-0.16.114-Windows-arm64.zip</url><hash-sum type="SHA-256">C696039BC854E8D25C27A89BFA11486AD6965AAC276F1FED7A58F13CBCF29280</hash-sum></version>
-</package>
-  <package name="libasciichat"><title>libasciichat</title><url>https://ascii-chat.com</url><description>Development headers, libraries, and CMake integration files for libasciichat.</description>
   <version name="0.16.114" package="libasciichat" type="zip"><url>https://github.com/zfogg/ascii-chat/releases/download/v0.16.114/libasciichat-0.16.114-Windows-amd64.zip</url><hash-sum type="SHA-256">F6FF0109B6A583689FB975278267A0CC61FC347EE293F207DB3C32E17E9E5EB0</hash-sum></version>
-</package>
-  <package name="libasciichat-arm64"><title>libasciichat (ARM64)</title><url>https://ascii-chat.com</url><description>Development headers, libraries, and CMake integration files for libasciichat.</description>
   <version name="0.16.114" package="libasciichat-arm64" type="zip"><url>https://github.com/zfogg/ascii-chat/releases/download/v0.16.114/libasciichat-0.16.114-Windows-arm64.zip</url><hash-sum type="SHA-256">CCE78B27C07FB4FEB33A8E3D6E6DEBD3523DAA3994EC653A0310B641932B4068</hash-sum></version>
-</package>
-
-
-
-
 </root>
